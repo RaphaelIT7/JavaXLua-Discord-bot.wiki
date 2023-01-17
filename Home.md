@@ -1,6 +1,6 @@
 Welcome to the JavaXLua-Discord-bot wiki!
 
-# discord.Create(Token)
+# discord.Create(Token)[test]
 #### Token: The bot token to use
 After the bot successfully logged in, you can use the other functions.
 
