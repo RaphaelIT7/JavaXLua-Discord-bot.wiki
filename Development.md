@@ -1,1 +1,0 @@
-This category will list all functions available in Lua.
