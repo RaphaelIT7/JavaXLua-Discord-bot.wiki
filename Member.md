@@ -113,3 +113,27 @@ A list of all Permissions:
 * VOICE_START_ACTIVITIES
 * VOICE_STREAM
 * VOICE_USE_VAD
+
+# Member.getOnlineStatus
+Returns the Online status of the Member.
+
+A list of all Statuses:
+* DO_NOT_DISTURB
+* IDLE
+* INVISIBLE
+* OFFLINE
+* ONLINE
+* UNKNOWN
+
+# Member.getActiveClients
+returns a Table containing all Active clients of the Member.
+
+
+A list of all Client types:
+* DESKTOP
+* WEB
+* MOBILE
+* UNKNOWN
+
+# Member.getEffectiveAvatarUrl
+The URL for the member's effective avatar image.If they do not have a per guild avatar set, this will return the URL oftheir effective User Avatar.
