@@ -1,21 +1,21 @@
 This page documents all functions contained in the Command(or SlashCommandInteractionEvent) table.
 
-# Command.getId
+# Cmd.getId
 returns the Id of the command as a String.
 
-# Command.getIdLong
+# Cmd.getIdLong
 returns the Id of the command as a Long.
 
-# Command.getName
+# Cmd.getName
 The command name.
 
-# Command.getUser
+# Cmd.getUser
 returns the User who executed the command.
 
-# Command.getMember
+# Cmd.getMember
 returns the Member who executed the command.
 
-# Command.getToken
+# Cmd.getToken
 The interaction token used for responding to an interaction.
 
 # Command.getTypeRaw
