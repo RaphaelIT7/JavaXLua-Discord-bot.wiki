@@ -1,7 +1,9 @@
 Welcome to the JavaXLua-Discord-bot wiki!
 
 # discord.Create
-Token: The bot token to use  
+#### Token
+The bot token to use  
+---
 After the bot successfully logged in, you can use the other functions.
 
 # discord.RegisterCommand
