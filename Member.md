@@ -7,7 +7,7 @@ The Id of the member to check or the table of the member.
 ---
 Whether this Member can interact with the provided Member(kick/ban/etc.)
 
-# Member.canInteractRole
+# Membe.canInteractRole
 Whether this Member can interact with the provided Role(kick/ban/move/modify/delete/etc.)
 
 # Member.isOwner
