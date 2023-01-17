@@ -8,3 +8,6 @@ After the bot successfully logged in, you can use the other functions.
 #### Name: The name of the command.
 #### Description: The description of the command. Cannot be empty!
 #### Callback: The function to call when the command has been executed.
+
+# [Star Formation Theory][sft]
+[Reference to this section](#sft)
