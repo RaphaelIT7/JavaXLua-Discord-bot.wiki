@@ -36,3 +36,39 @@ A list of all Flags:
 * UNKNOWN
 * VERIFIED_BOT
 * VIERIFED_DEVELOPER
+
+# User.getFlagsRaw
+Returns the bitmask representation of the UserFlags of the User.
+
+# User.getTimeCreated
+returns a table containing the date then the user was created.
+
+Table structure:
+| KEYs       |
+| ---------- |
+| year       |
+| month      |
+| day        |
+| hour       |
+| minute     |
+| second     |
+| milisecond |
+
+# User.getDiscriminator
+The discriminator of the [User]. Used to differentiate between users with the same usernames.  
+This only contains the 4 digits after the username and the #.
+
+# User.getAvatarId
+The Discord ID for this user's avatar image.If the user has not set an image, this will return null.
+
+# User.getAvatarUrl
+The URL for the user's avatar image.If the user has not set an image, this will return null.
+
+# User.getDefaultAvatarId
+The Discord ID for this user's default avatar image.
+
+# User.getDefaultAvatarUrl
+The URL for the user's default avatar image.
+
+# User.getEffectiveAvatarUrl
+The URL for the user's avatar image.If they do not have an avatar set, this will return the URL of theirdefault avatar
