@@ -1,4 +1,4 @@
-This Page documents all functions from the User table.
+This Page documents all functions contained in the User table.
 
 # User.isBot
 Returns whether or not the given user is a Bot-Account.
