@@ -18,16 +18,16 @@ returns the Member who executed the command.
 # Cmd.getToken
 The interaction token used for responding to an interaction.
 
-# Command.getTypeRaw
+# Cmd.getTypeRaw
 The raw interaction type.
 
-# Command.getUserLocale
+# Cmd.getUserLocale
 Returns the selected language of the user who executed the command.
 
-# Command.getTimeCreated
+# Cmd.getTimeCreated
 Returns the Time when the Command has been created.
 
-# Command.getChannelType
+# Cmd.getChannelType
 The ChannelType for the channel this interaction came from.
 
 A list of all ChannelTypes.
@@ -44,27 +44,27 @@ A list of all ChannelTypes.
 * UNKNOWN
 * VOICE
 
-# Command.getResponseNumber
+# Cmd.getResponseNumber
 The current sequence for this event.
 
-# Command.getCommandId
+# Cmd.getCommandId
 The command id returned as a String.
 
-# Command.getCommandType
+# Cmd.getCommandType
 The Type of command this interaction is for.
 
-# Command.getCommandIdLong
+# Cmd.getCommandIdLong
 The command id returned as a Long.
 
-# Command.getCommandString
+# Cmd.getCommandString
 Gets the display string for this command. 
 
-# Command.getFullCommandName
+# Cmd.getFullCommandName
 Combination of getName() getSubcommandGroup() and getSubcommandName()
 . This will format the command into a path such as mod mute where mod would be the getName() and mute the getSubcommandName().
 
-# Command.getSubcommandName
+# Cmd.getSubcommandName
 The subcommand name. 
 
-# Command.getSubcommandGroup
+# Cmd.getSubcommandGroup
 The subcommand group name. 
